@@ -106,7 +106,7 @@ class SegmentEditorEffect(AbstractScriptedSegmentEditorEffect):
       elif widgetClassName=="qMRMLNodeComboBox":
         widget.connect("currentNodeChanged(vtkMRMLNode*)", self.updateMRMLFromGUI)
       elif widgetClassName=="QButtonGroup":
-        widget.connect("buttonClicked(int)", self.updateMRMLFromGUI)
+        widget.connect("idClicked(int)", self.updateMRMLFromGUI)
       elif widgetClassName=="qMRMLSegmentSelectorWidget":
         widget.connect("currentSegmentChanged(QString)", self.updateMRMLFromGUI)
       else:
